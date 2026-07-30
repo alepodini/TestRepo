@@ -1,0 +1,26 @@
+#tomato {
+    color: tomato;
+}
+
+#swung {
+    font-family:fantasy;
+    color: white;
+}
+
+#subtitle {
+    color: rgb(255, 237, 215);
+}
+
+
+body {
+    background-color: rgb(6, 172, 208);
+}
+
+a {
+    color: crimson;
+    font-size: large;
+}
+
+a:hover {
+    color:tomato;
+}
